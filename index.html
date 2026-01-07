@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Internshade</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    
+  <nav>
+    <div class="logo">INTERNSHADE</div>
+    <ul>
+      <li><a href="internships.html">Internships</a></li>
+      <li><a href="#">Online Trainings</a></li>
+      <li><a href="Register.html">Register</a></li>
+      <li><a href="Login.html">Login</a></li>
+    </ul>
+  </nav>
+<div class="search-filter">
+  <input type="text" id="searchInput" placeholder="Search by role or location" onkeyup="filterInternships()" />
+</div>
+
+  <header>
+    <section class="internships">
+  <h2>Popular Internships</h2>
+  <div class="cards">
+    <div class="card">
+      <h3>Web Development</h3>
+      <p>Location: Remote</p>
+      <button>Apply Now</button>
+    </div>
+    <div class="card">
+      <h3>Data Science</h3>
+      <p>Location: Bangalore</p>
+      <button>Apply Now</button>
+    </div>
+    <div class="card">
+      <h3>Marketing</h3>
+      <p>Location: Mumbai</p>
+      <button>Apply Now</button>
+    </div>
+  </div>
+</section>
+
+    <div class="header-text">
+      <h1>Get Ahead. <br />Learn New Skills.</h1>
+      <p>Train online and get internships in your favorite profile.</p>
+      <button onclick="showMessage()">Browse Internships</button>
+    </div>
+    <div class="right-section" ></div>
+
+    </div>
+  </header>
+
+  <script src="script.js"></script>
+</body>
+</html>
